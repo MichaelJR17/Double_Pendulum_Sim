@@ -1,2 +1,18 @@
 # Double_Pendulum_Sim
-Simulates double pendulum motion using both Euler's Method and Runge-Kutta 45. Verifies validity with energy calculations and measuring eigenfrequencies at small oscillations
+
+
+## Introduction:
+The double pendulum is a mechanical system that is people's very first introduction to chaotic behavior. It attaches another mass to the simple pendulum that acts as an additional pivot point, introducing another degree of freedom. This project simulates and animates the expected behavior of the double pendulum, allowing the user to tweak initial conditions and the two masses of the system. The simulation is verified by tracking the evolution of the energy over time in tandem with performing Fourier transforms to measure the frequencies of oscillations at small amplitudes.
+
+## Equations of Motion:
+
+# Math Test
+
+```math
+E = mc^2
+```
+
+$$
+E = mc^2
+$$
+
