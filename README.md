@@ -10,6 +10,8 @@ The following is a derivation of the equations of motions for the double pendulu
 
 <img src="double_pendulum_diag.jpeg" alt="Double Pendulum Diagram" width="300">
 
+The angles of both pendulums are measured off the vertical. 
+
 $$
 L = \frac{1}{2}l^2[(m_1+m_2)\dot{\phi_1}^2+m_2\dot{\phi_2}^2+2m_2\dot{\phi_1}\dot{\phi_2}\cos(\phi_1-\phi_2)] + (m_1+m_2)gl\cos\phi_1 + m_2gl\cos\phi_2
 $$
