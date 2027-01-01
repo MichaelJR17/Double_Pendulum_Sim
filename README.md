@@ -20,7 +20,7 @@ $$
 x_2 = l(\sin\phi_1 + \sin\phi_2),\quad y_2 = -l(\cos\phi_1 + \cos\phi_2)
 $$
 
-Where $x_1$, $y_1$, $x_2$, $y_2$ are the horizontal and vertical coordinates of the first and second pendulums respectively. Taking time derivatives, the cartesian velocities are then given by,
+Where $x_1$, $y_1$, $x_2$, $y_2$ are the horizontal and vertical coordinates of the first and second pendulums respectively and $l$ is the length of both rods. Taking time derivatives, the cartesian velocities are then given by,
 
 
 $$
@@ -32,8 +32,21 @@ $$
 $$
 
 
-Where $\dot\phi_1$ and $\dot\phi_2$ are the angular speeds. These expressions 
+Where $\dot\phi_1$ and $\dot\phi_2$ are the angular speeds. The kinetic energies of both pendulums can now be obtained, with the sum of the two being the total kinetic energy.
 
+$$
+T_1 = \frac{1}{2}m_1(\dot x_1^2 + \dot y_1^2) = \frac{1}{2}m_1l^2\dot\phi_1^2,\quad T_2 = \frac{1}{2}m_2(\dot x_2^2 + \dot y_2^2) = \frac{1}{2}m_2l^2(\dot\phi_1^2 + \dot\phi_2^2 + 2\dot\phi_1\dot\phi_2\cos(\phi_1-\phi_2))
+$$
+
+$$
+T = T_1 + T_2 = \frac{1}{2}l^2((m_1+m_2)\dot\phi_1^2 + m_2\dot\phi_2^2 + 2m_2\dot\phi_1\dot\phi_2\cos(\phi_1-\phi_2)
+$$
+
+With $m_1$ and $m_2$ being the two masses. The gravitational potential energy of the system is given by
+
+$$
+U = m_1gy_1 + m_2gy_2 = -(m_1+m_2)gl\cos\phi_1-m_2gl\cos\phi_2
+$$
 
 $$
 L = \frac{1}{2}l^2[(m_1+m_2)\dot{\phi_1}^2+m_2\dot{\phi_2}^2+2m_2\dot{\phi_1}\dot{\phi_2}\cos(\phi_1-\phi_2)] + (m_1+m_2)gl\cos\phi_1 + m_2gl\cos\phi_2
