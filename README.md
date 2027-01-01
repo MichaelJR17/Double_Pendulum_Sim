@@ -6,13 +6,9 @@ The double pendulum is a mechanical system that is people's very first introduct
 
 ## Equations of Motion:
 
-# Math Test
-
-```math
-E = mc^2
-```
 
 $$
-E = mc^2
+L = \frac{1}{2}[(m_1+m_2)l^2\dot{\phi_1}^2+m_2\dot{\phi_2}^2+2m_2\dot{\phi_1}\dot{\phi_2}\cos(\phi_1-\phi_2)]
 $$
+
 
