@@ -12,5 +12,5 @@ L = \frac{1}{2}l^2[(m_1+m_2)l\dot{\phi_1}^2+m_2\dot{\phi_2}^2+2m_2\dot{\phi_1}\d
 $$
 
 ![example](double_pendulum_diag.jpeg)
-img src="double_pendulum_diag.jpeg" alt="Double Pendulum Diagram" width="400"
+<img src="double_pendulum_diag.jpeg" alt="Double Pendulum Diagram" width="400">
 
