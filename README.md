@@ -11,6 +11,5 @@ $$
 L = \frac{1}{2}l^2[(m_1+m_2)l\dot{\phi_1}^2+m_2\dot{\phi_2}^2+2m_2\dot{\phi_1}\dot{\phi_2}\cos(\phi_1-\phi_2)] + (m_1+m_2)gl\cos\phi_1 + m_2gl\cos\phi_2
 $$
 
-![example](double_pendulum_diag.jpeg)
 <img src="double_pendulum_diag.jpeg" alt="Double Pendulum Diagram" width="400">
 
