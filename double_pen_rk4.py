@@ -23,7 +23,7 @@ start_time = time.perf_counter() #Start timer
 
 T = 100 #runtime of sim
 dt = 0.0001 #time step in seconds
-N = int(T/dt) #number of steps in euler
+N = int(T/dt) #number of time steps 
 theta1_i, theta2_i = pi/16, 0
 omega1_i, omega2_i = 0, 0
 l = 1
@@ -44,7 +44,7 @@ print(sol.message)
 
 x0, y0 = 0.0, 2*l #coordinates of pivot point of pendulum
 
-x1, y1 = x0 + l*np.sin(theta1), y0 - l*np.cos(theta1) #setting up x and y positions of pendulums after calculating their angles from euler_step
+x1, y1 = x0 + l*np.sin(theta1), y0 - l*np.cos(theta1) #setting up x and y positions of pendulums after calculating their angles
 x2, y2 = x1 + l*np.sin(theta2), y1 - l*np.cos(theta2) 
 
 KE = 1/2*(m1+m2)*l**2*omega1**2 + 1/2*m2*l**2*omega2**2 + m2*l**2*omega1*omega2*np.cos(theta1-theta2) #kinetic energy
