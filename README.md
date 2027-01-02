@@ -38,16 +38,63 @@ $$
 T_1 = \frac{1}{2}m_1(\dot x_1^2 + \dot y_1^2) = \frac{1}{2}m_1l^2\dot\phi_1^2,\quad T_2 = \frac{1}{2}m_2(\dot x_2^2 + \dot y_2^2) = \frac{1}{2}m_2l^2(\dot\phi_1^2 + \dot\phi_2^2 + 2\dot\phi_1\dot\phi_2\cos(\phi_1-\phi_2))
 $$
 
-$$
-T = T_1 + T_2 = \frac{1}{2}l^2((m_1+m_2)\dot\phi_1^2 + m_2\dot\phi_2^2 + 2m_2\dot\phi_1\dot\phi_2\cos(\phi_1-\phi_2)
-$$
-
-With $m_1$ and $m_2$ being the two masses. The gravitational potential energy of the system is given by
+$m_1$ and $m_2$ are the two masses. The gravitational potential energy of the system is given by
 
 $$
 U = m_1gy_1 + m_2gy_2 = -(m_1+m_2)gl\cos\phi_1-m_2gl\cos\phi_2
 $$
 
+where $g$ is the gravitational acceleration. Using both expressions of the kinetic and potential energies, the Lagrangian can now be written as
+
 $$
-L = \frac{1}{2}l^2[(m_1+m_2)\dot{\phi_1}^2+m_2\dot{\phi_2}^2+2m_2\dot{\phi_1}\dot{\phi_2}\cos(\phi_1-\phi_2)] + (m_1+m_2)gl\cos\phi_1 + m_2gl\cos\phi_2
+L = T - U = \frac{1}{2}l^2[(m_1+m_2)\dot{\phi_1}^2+m_2\dot{\phi_2}^2+2m_2\dot{\phi_1}\dot{\phi_2}\cos(\phi_1-\phi_2)] + (m_1+m_2)gl\cos\phi_1 + m_2gl\cos\phi_2
 $$
+
+To obtain the equations of motion for both $\phi_1$ and $\phi_2$, the Euler-Lagrange equations can be used. 
+
+$$
+\frac{\partial L}{\partial \phi} = \frac{d}{dt}\left(\frac{\partial L}{\partial \dot\phi}\right)
+$$
+
+Taking the partial derivatives of the Lagrangian with respect to the generalized coordinates and velocities
+
+$$
+\frac{\partial L}{\partial \phi_1} = -m_2l^2\dot\phi_1\dot\phi_2\sin(\phi_1-\phi_2) -(m_1+m_2)gl\sin\phi_1,\quad \frac{\partial L}{\partial \dot\phi_1} = l^2((m_1+m_2)\dot\phi_1+m_2\dot\phi_2\cos(\phi_1-\phi_2))
+$$
+
+$$
+\frac{\partial L}{\partial \phi_2} = m_2l^2\dot\phi_1\dot\phi_2sin(\phi_1-\phi_2) - m_2gl\sin\phi_2,\quad \frac{\partial L}{\partial \dot\phi_2} = m_2l^2(\dot\phi_2 + \dot\phi_1\cos(\phi_1-\phi_2))
+$$
+
+Then, taking the time derivative of the partial with respect to the generalized velocities, 
+
+$$
+\frac{d}{dt}\left(\frac{\partial L}{\partial \dot\phi_1}\right) = (m_1+m_2)l^2\ddot\phi_1+m_2l^2(\ddot\phi_2\cos(\phi_1-\phi_2))-\ddot\phi_2(\dot\phi_1-\dot\phi_2)\sin(\phi_1-\phi_2))
+$$
+
+$$
+\frac{d}{dt}\left(\frac{\partial L}{\partial \dot\phi_2}\right) = m_2l^2(\ddot\phi_2+\ddot\phi_1\cos(\phi_1-\phi_2)-\dot\phi_1(\dot\phi_1-\dot\phi_2)\sin(\phi_1-\phi_2)
+$$
+
+Now setting these expressions to their respective Lagrangian coordinate derivative and some algebra, the equations of motion are obtained
+
+
+$$
+\ddot\phi_1 + \frac{m_2\ddot\phi_2\cos(\phi_1-\phi_2)+m_2\dot\phi_2^2\sin(\phi_1-\phi_2}{m_1+m_2} = -\frac{g}{l}sin\phi_1 
+$$
+
+$$
+\ddot\phi_2+\ddot\phi_1\cos(\phi_1-\phi_2)-\dot\phi_1^2\sin(\phi_1-\phi_2) = -\frac{g}{l}\sin\phi_2
+$$
+
+This is a set of coupled, second order differential equations that govern the motion of the two masses on the double pendulum. Assuming small amplitudes of oscillation and angular speeds, these can simplified drastically. A more in depth discussion on this approximation is detailed in the "Verification" section.
+
+## Methods of Simulations
+
+Euler's method 
+
+
+
+
+
+
